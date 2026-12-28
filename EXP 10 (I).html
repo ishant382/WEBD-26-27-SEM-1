@@ -1,12 +1,19 @@
+Code i
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ShopEase</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
-            font-family: Arial;
+            font-family: Arial, sans-serif;
         }
 
         .navbar {
@@ -15,41 +22,50 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 15px;
+            padding: 1rem 1.25rem;
         }
 
         .logo {
-            font-size: 22px;
+            font-size: 1.4rem;
             font-weight: bold;
         }
 
-        .links a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
-
+        .links a,
         .right a {
             color: white;
             text-decoration: none;
-            margin: 10px;
+            margin: 0 0.6rem;
         }
 
-        h2 {
-            margin: 10px;
+        .links a:hover,
+        .right a:hover {
+            color: #f4b400;
         }
 
-        @media (max-width: 600px) {
+        .content {
+            padding: 1rem;
+        }
+
+        .footer-info {
+            padding: 0 1rem 1rem 1rem;
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
             .navbar {
                 flex-direction: column;
-                gap: 15px;
+                gap: 0.9rem;
             }
 
             .links {
                 display: flex;
                 flex-direction: column;
                 text-align: center;
-                gap: 10px;
+                gap: 0.6rem;
+            }
+
+            .links a {
+                margin: 0; 
             }
         }
     </style>
@@ -58,10 +74,7 @@
 <body>
 
     <div class="navbar">
-
-        <div class="logo">
-            ShopEase
-        </div>
+        <div class="logo">ShopEase</div>
 
         <div class="links">
             <a href="#">Home</a>
@@ -75,15 +88,19 @@
             <a href="#">Cart 🛒</a>
             <a href="#">Login</a>
         </div>
-
     </div>
-    <h2>Welcome to ShopEase!</h2>
-    <p>Your one-stop destination for all shopping needs.</p>
+
+    <div class="content">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+
     <hr>
-    <p align="right">
-    Ishant Jaiswal<br>
-    2026B01011006<br>
-    CSE 7 SR NO.27
+    <p class="footer-info">
+        Ishant Jaiswal<br>
+        2026B01011006<br>
+        CSE 7 SR NO.27
     </p>
+
 </body>
 </html>
