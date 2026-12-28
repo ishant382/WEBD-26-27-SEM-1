@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Hamburger Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.25rem;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .links a,
+        .right a {
+            color: white;
+            text-decoration: none;
+            margin: 0 0.6rem;
+        }
+
+        .links a:hover,
+        .right a:hover {
+            color: #f4b400;
+        }
+
+       
+        #menu-toggle {
+            display: none;
+        }
+
+      
+        .hamburger {
+            display: none;
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+
+        .content {
+            padding: 1rem;
+        }
+
+        .footer-info {
+            padding: 0 1rem 1rem 1rem;
+            text-align: right;
+        }
+
+     
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .links {
+                display: none; 
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #333;
+                text-align: center;
+                padding: 0.75rem 0;
+            }
+
+            .links a {
+                margin: 0.6rem 0;
+            }
+
+        
+            #menu-toggle:checked ~ .links {
+                display: flex;
+            }
+
+            .right a {
+                margin: 0 0.35rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">ShopEase</div>
+
+      
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="right">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+
+    <hr>
+    <p class="footer-info">
+        Ishant Jaiswal<br>
+        2026B01011006<br>
+        CSE 7 SR NO.27
+    </p>
+
+</body>
+</html>
